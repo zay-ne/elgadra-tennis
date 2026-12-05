@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" width="880" height="570" role="img" aria-label="Schematischer Schichtenaufbau eines Ziegelmehl Tennisplatzes">
+  <rect width="880" height="570" fill="#181A1D"/>
+  <text x="36" y="40" fill="#F2F0EB" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="600">Aufbau eines Ziegelmehl Tennisplatzes</text>
+  <text x="36" y="64" fill="#B8BDC4" font-family="system-ui, -apple-system, sans-serif" font-size="13">Schematischer Querschnitt von der Ziegelmehl Deckschicht bis zur Drainage</text>
+  <line x1="36" y1="80" x2="844" y2="80" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+
+  <defs>
+    <pattern id="exp-gravel" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="rgba(255,255,255,0.16)"/>
+      <circle cx="9" cy="8" r="1.7" fill="rgba(0,0,0,0.25)"/>
+    </pattern>
+    <pattern id="exp-filter" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="5" r="2" fill="rgba(255,255,255,0.12)"/>
+      <circle cx="11" cy="10" r="2" fill="rgba(0,0,0,0.2)"/>
+    </pattern>
+  </defs>
+
+  <g transform="translate(0, 84)">
+    <!-- 05 Drainage -->
+    <g transform="translate(0, 44)">
+      <polygon points="80,254 280,200 480,254 280,308" fill="#545B53" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="80,254 280,308 280,372 80,318" fill="#3C413B" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="280,308 480,254 480,318 280,372" fill="#2F332E" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+
+      <!-- Perspective-exact drainage trenches & pipes projected flush onto left-front cutaway face -->
+      <g transform="matrix(0.965, 0.261, 0, 1, 140, 306)">
+        <path d="M-19,-36 L19,-36 L15,16 Q0,21 -15,16 Z" fill="#6F6B62" stroke="rgba(255,255,255,0.16)" stroke-width="0.9"/>
+        <circle cx="0" cy="1" r="10.5" fill="#121417" stroke="#5BC0EB" stroke-width="2"/>
+        <path d="M-7,3 Q0,7 7,3 A8,8 0 0 1 -7,3 Z" fill="#38BDF8" fill-opacity="0.55"/>
+        <circle cx="3" cy="-2" r="5.5" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      </g>
+      <g transform="matrix(0.965, 0.261, 0, 1, 224, 329)">
+        <path d="M-19,-36 L19,-36 L15,16 Q0,21 -15,16 Z" fill="#6F6B62" stroke="rgba(255,255,255,0.16)" stroke-width="0.9"/>
+        <circle cx="0" cy="1" r="10.5" fill="#121417" stroke="#5BC0EB" stroke-width="2"/>
+        <path d="M-7,3 Q0,7 7,3 A8,8 0 0 1 -7,3 Z" fill="#38BDF8" fill-opacity="0.55"/>
+        <circle cx="3" cy="-2" r="5.5" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+      </g>
+      <line x1="296" y1="336" x2="464" y2="290.6" stroke="rgba(91,192,235,0.45)" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+      <polyline points="484,286 516,286 538,286" fill="none" stroke="#B8BDC4" stroke-width="1"/>
+      <text x="550" y="283" fill="#F2F0EB" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="600">Drainage</text>
+      <text x="550" y="302" fill="#B8BDC4" font-family="system-ui, -apple-system, sans-serif" font-size="12">Parallele Dränrohre im Untergrund</text>
+    </g>
+
+    <!-- 04 Filterschicht -->
+    <g transform="translate(0, 22)">
+      <polygon points="80,200 280,146 480,200 280,254" fill="#A89C87" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="80,200 280,254 280,308 80,254" fill="#867B67" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="280,254 480,200 480,254 280,308" fill="#6F6655" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="80,200 280,254 280,308 80,254" fill="url(#exp-filter)"/>
+      <polyline points="484,227 516,227 538,227" fill="none" stroke="#B8BDC4" stroke-width="1"/>
+      <text x="550" y="224" fill="#F2F0EB" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="600">Filterschicht</text>
+      <text x="550" y="243" fill="#B8BDC4" font-family="system-ui, -apple-system, sans-serif" font-size="12">Frostschutz und Durchlässigkeit</text>
+    </g>
+
+    <!-- 03 Tragschicht -->
+    <g transform="translate(0, 0)">
+      <polygon points="80,156 280,102 480,156 280,210" fill="#7D8287" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="80,156 280,210 280,254 80,200" fill="#60656A" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="280,210 480,156 480,200 280,254" fill="#4D5256" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="80,156 280,210 280,254 80,200" fill="url(#exp-gravel)"/>
+      <polyline points="484,178 516,178 538,178" fill="none" stroke="#B8BDC4" stroke-width="1"/>
+      <text x="550" y="175" fill="#F2F0EB" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="600">Tragschicht</text>
+      <text x="550" y="194" fill="#B8BDC4" font-family="system-ui, -apple-system, sans-serif" font-size="12">Stabile Basis und Wasserabfluss</text>
+    </g>
+
+    <!-- 02 Dynamische Schicht -->
+    <g transform="translate(0, -22)">
+      <polygon points="80,132 280,78 480,132 280,186" fill="#9E4635" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="80,132 280,186 280,210 80,156" fill="#823527" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polygon points="280,186 480,132 480,156 280,210" fill="#6A2A1E" stroke="rgba(255,255,255,0.2)" stroke-width="0.9"/>
+      <polyline points="484,144 510,144 522,136 538,136" fill="none" stroke="#B8BDC4" stroke-width="1"/>
+      <text x="550" y="133" fill="#F2F0EB" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="600">Dynamische Schicht</text>
+      <text x="550" y="152" fill="#B8BDC4" font-family="system-ui, -apple-system, sans-serif" font-size="12">Bindeschicht aus Ziegelbrechsand</text>
+    </g>
+
+    <!-- 01 Ziegelmehl Deckschicht with perspective-exact flush court lines -->
+    <g transform="translate(0, -44)">
+      <polygon points="80,120 280,66 480,120 280,174" fill="#C94A38" stroke="#C7E64D" stroke-width="1.5"/>
+      <polygon points="80,120 280,174 280,186 80,132" fill="#A52422" stroke="#C7E64D" stroke-width="1.2"/>
+      <polygon points="280,174 480,120 480,132 280,186" fill="#871E1C" stroke="#C7E64D" stroke-width="1.2"/>
+
+      <polygon points="124,131.9 324,77.9 331,79.8 131,133.8" fill="#F8F7F4"/>
+      <polygon points="124,131.9 131,133.8 131,136.3 124,134.4" fill="#DDDAD2"/>
+      <polygon points="216,156.7 416,102.7 423,104.6 223,158.6" fill="#F8F7F4"/>
+      <polygon points="216,156.7 223,158.6 223,161.1 216,159.2" fill="#DDDAD2"/>
+      <polygon points="224,104.9 231,103.0 387,145.1 380,147.0" fill="#F8F7F4"/>
+      <polygon points="380,147.0 387,145.1 387,147.6 380,149.5" fill="#C9C5BC"/>
+
+      <polyline points="484,126 510,126 522,100 538,100" fill="none" stroke="#C7E64D" stroke-width="1.2"/>
+      <text x="550" y="97" fill="#C7E64D" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="600">Ziegelmehl Deckschicht</text>
+      <text x="550" y="116" fill="#B8BDC4" font-family="system-ui, -apple-system, sans-serif" font-size="12">Oberste Spielschicht</text>
+    </g>
+  </g>
+</svg>
