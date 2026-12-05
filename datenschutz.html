@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+<!-- SYNC:HEAD:START -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung | Akram Elgadra Tennisplatz Service</title>
+<meta name="description" content="Hinweise zur Datenverarbeitung gemäß DSGVO, Server-Logfiles, Widerspruchsrecht und Profiling.">
+<link rel="icon" type="image/png" href="./favicon.png">
+<script>
+  (function () {
+    var stored = null;
+    try { stored = localStorage.getItem('elgadra-theme'); } catch (e) {}
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var theme = stored === 'dark' || stored === 'light' ? stored : (prefersDark ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>
+<link rel="stylesheet" href="./styles/main.css">
+<script type="module" src="./scripts/app.js"></script>
+<!-- SYNC:HEAD:END -->
+</head>
+<body>
+<!-- SYNC:HEADER:START -->
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+<div class="utility-bar">
+  <div class="container utility-inner">
+    <p class="utility-tagline">Ziegelmehl Tennisplatzbau, Platzpflege und Ausstattung in Bonn.</p>
+    <div class="utility-links">
+      <a class="tabular" href="tel:+491775596650">+49 177 559 6650</a>
+      <a href="mailto:akram@elgadra-tennis.de">akram@elgadra-tennis.de</a>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="./index.html" aria-label="Akram Elgadra Tennisplatz Service, Startseite">
+      <img class="brand-logo brand-logo-light" src="./assets/images/original/logo-light-bg.jpg" alt="Akram Elgadra Tennisplatz Service" width="206" height="80">
+      <img class="brand-logo brand-logo-dark" src="./assets/images/original/logo-main.png" alt="Akram Elgadra Tennisplatz Service" width="240" height="80">
+    </a>
+
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <a href="./index.html" data-nav="index.html">Startseite</a>
+      <div class="nav-dropdown">
+        <a href="./leistungen.html" data-nav="leistungen.html">Leistungen</a>
+        <div class="nav-submenu" aria-label="Unterseiten Leistungen">
+          <a href="./neubau.html" data-nav="neubau.html">Neubau aus Ziegelmehl</a>
+          <a href="./sanierung.html" data-nav="sanierung.html">Grundinstandsetzung</a>
+          <a href="./fruehjahrsueberholung.html" data-nav="fruehjahrsueberholung.html">Frühjahrsüberholung</a>
+          <a href="./ausstattung.html" data-nav="ausstattung.html">Ausstattung und Gartenbau</a>
+        </div>
+      </div>
+      <a href="./ueber-uns.html" data-nav="ueber-uns.html">Über uns</a>
+      <a href="./projekte.html" data-nav="projekte.html">Unsere Arbeit</a>
+      <a href="./kontakt.html" data-nav="kontakt.html">Kontakt</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary header-cta" href="./kontakt.html">Anfrage</a>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Farbschema wechseln">
+        <svg class="brand-icon icon-for-dark" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.75"/>
+          <path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+        </svg>
+        <svg class="brand-icon icon-for-light" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19.5 14.2A7.8 7.8 0 0 1 9.8 4.5a7.8 7.8 0 1 0 9.7 9.7Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="miter"/>
+        </svg>
+      </button>
+      <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menü öffnen">
+        <svg class="brand-icon icon-open" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 7h18M3 12h18M3 17h12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+        </svg>
+        <svg class="brand-icon icon-close" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <nav class="container mobile-nav" aria-label="Mobile Navigation">
+      <a href="./index.html" data-nav="index.html">Startseite</a>
+      <a href="./leistungen.html" data-nav="leistungen.html">Leistungen</a>
+      <div class="mobile-subnav">
+        <a href="./neubau.html" data-nav="neubau.html">Neubau aus Ziegelmehl</a>
+        <a href="./sanierung.html" data-nav="sanierung.html">Grundinstandsetzung</a>
+        <a href="./fruehjahrsueberholung.html" data-nav="fruehjahrsueberholung.html">Frühjahrsüberholung</a>
+        <a href="./ausstattung.html" data-nav="ausstattung.html">Ausstattung und Gartenbau</a>
+      </div>
+      <a href="./ueber-uns.html" data-nav="ueber-uns.html">Über uns</a>
+      <a href="./projekte.html" data-nav="projekte.html">Unsere Arbeit</a>
+      <a href="./kontakt.html" data-nav="kontakt.html">Kontakt</a>
+      <div class="mobile-actions">
+        <a class="btn btn-outline" href="tel:+491775596650">+49 177 559 6650</a>
+        <a class="btn btn-primary" href="./kontakt.html">Anfrage senden</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<!-- SYNC:HEADER:END -->
+
+<main id="inhalt">
+  <!-- Distinct Subpage Layout: Structured Legal Reference with Side TOC -->
+  <div class="container legal-layout">
+    <nav class="legal-toc" aria-label="Inhaltsverzeichnis Datenschutz">
+      <a href="#verantwortlicher">1. Verantwortliche Stelle</a>
+      <a href="#hosting">2. Hosting und Logfiles</a>
+      <a href="#schriften">3. Lokale Schriften und Cookies</a>
+      <a href="#kontaktaufnahme">4. Kontaktaufnahme</a>
+      <a href="#links">5. Externe Links</a>
+      <a href="#widerspruch">6. Widerspruchsrecht</a>
+      <a href="#profiling">7. Profiling</a>
+      <a href="#rechte">8. Weitere Betroffenenrechte</a>
+    </nav>
+
+    <article class="legal-measure legal-doc">
+      <h1>Datenschutzerklärung</h1>
+
+      <section class="legal-block" id="verantwortlicher">
+        <h2>1. Verantwortliche Stelle</h2>
+        <p>
+          Verantwortlich für die Datenverarbeitung auf dieser Website gemäß Art. 4 Nr. 7 DSGVO ist:
+        </p>
+        <p>
+          <strong>Akram Elgadra Tennisplatz Service</strong><br>
+          Inhaber: Akram Elgadra<br>
+          Röckumstraße 132, 53121 Bonn, Deutschland<br>
+          Telefon: <a class="text-link tabular" href="tel:+491775596650">+49 177 559 6650</a><br>
+          E-Mail: <a class="text-link" href="mailto:akram@elgadra-tennis.de">akram@elgadra-tennis.de</a>
+        </p>
+      </section>
+
+      <section class="legal-block" id="hosting">
+        <h2>2. Hosting und Server-Logfiles</h2>
+        <p>
+          Beim Aufruf dieser Website speichert der Hosting-Anbieter technisch erforderliche
+          Verbindungsdaten in Server-Logfiles. Dazu gehören IP-Adresse, Datum und Uhrzeit des
+          Zugriffs, aufgerufene Datei, übertragene Datenmenge, Browsertyp, Betriebssystem und
+          Referrer-URL.
+        </p>
+        <p>
+          Die Verarbeitung erfolgt gemäß <strong>Art. 6 Abs. 1 lit. f DSGVO</strong> auf Basis
+          unseres berechtigten Interesses an einer sicheren und stabilen Bereitstellung der Website.
+        </p>
+        <p>
+          <strong>Aufbewahrungsdauer der Logfiles:</strong> Server-Logfiles werden aus
+          Sicherheitsgründen für maximal <strong>7 Tage</strong> gespeichert und anschließend
+          automatisch gelöscht oder anonymisiert. Eine längere Aufbewahrung erfolgt nur, soweit
+          dies zur Aufklärung konkreter Sicherheitsvorfälle oder Rechtsverletzungen erforderlich ist.
+          Vor dem Produktivbetrieb ist diese Frist bei Bedarf an den gewählten Webhoster anzupassen.
+        </p>
+      </section>
+
+      <section class="legal-block" id="schriften">
+        <h2>3. Lokale Schriftarten, kein Tracking, keine Cookies</h2>
+        <p>
+          Alle Schriftarten und Skripte liegen direkt auf dem eigenen Server. Es werden keine
+          Webanalyse-Dienste, keine Werbe-Tracker und keine Tracking-Cookies eingesetzt.
+          Für die von Ihnen gewählte Hell- oder Dunkel-Darstellung wird lediglich ein technischer
+          Eintrag im lokalen Speicher Ihres Browsers (localStorage) hinterlegt, der nicht an
+          Server übertragen wird.
+        </p>
+      </section>
+
+      <section class="legal-block" id="kontaktaufnahme">
+        <h2>4. Kontaktaufnahme per Formular, E-Mail, Telefon und WhatsApp</h2>
+        <p>
+          Wenn Sie uns per E-Mail, Telefon oder über das vorbereitende Anfrageformular
+          kontaktieren, verarbeiten wir Ihre übermittelten Angaben ausschließlich zur Bearbeitung
+          Ihrer Anfrage und für mögliche Rückfragen.
+        </p>
+        <p>
+          Rechtsgrundlage ist <strong>Art. 6 Abs. 1 lit. b DSGVO</strong> bei vorvertraglichen
+          oder vertraglichen Anfragen sowie im Übrigen <strong>Art. 6 Abs. 1 lit. f DSGVO</strong>.
+          Personenbezogene Daten aus Anfragen werden gelöscht, sobald sie für den jeweiligen Zweck
+          nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.
+        </p>
+        <p>
+          <strong>WhatsApp:</strong> Wenn Sie freiwillig den Link zu WhatsApp nutzen, verlassen Sie
+          diese Website und kommunizieren über WhatsApp Ireland Limited, 4 Grand Canal Square,
+          Dublin 2, Irland. Dabei können Metadaten durch den Anbieter verarbeitet werden. Als
+          Alternative stehen Telefon und E-Mail jederzeit zur Verfügung.
+        </p>
+      </section>
+
+      <section class="legal-block" id="links">
+        <h2>5. Externe Links</h2>
+        <p>
+          Karten oder externe Dienste wie Google Maps werden nicht automatisch eingebettet. Erst
+          wenn Sie aktiv auf einen externen Link klicken, wird eine Verbindung zum jeweiligen
+          Anbieter aufgebaut.
+        </p>
+      </section>
+
+      <section class="legal-block" id="widerspruch">
+        <h2>6. Widerspruchsrecht gemäß Art. 21 DSGVO</h2>
+        <p>
+          <strong>
+            Sie haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
+            jederzeit gegen die Verarbeitung Sie betreffender personenbezogener Daten, die auf
+            Grundlage von Art. 6 Abs. 1 lit. f DSGVO erfolgt, Widerspruch einzulegen.
+          </strong>
+        </p>
+        <p>
+          Legen Sie Widerspruch ein, verarbeiten wir Ihre betroffenen personenbezogenen Daten nicht
+          mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen, die Ihre
+          Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der
+          Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen. Den Widerspruch richten
+          Sie formlos an <a class="text-link" href="mailto:akram@elgadra-tennis.de">akram@elgadra-tennis.de</a>.
+        </p>
+      </section>
+
+      <section class="legal-block" id="profiling">
+        <h2>7. Automatisierte Entscheidungsfindung und Profiling</h2>
+        <p>
+          Eine automatisierte Entscheidungsfindung einschließlich Profiling gemäß Art. 22 DSGVO
+          findet auf dieser Website nicht statt.
+        </p>
+      </section>
+
+      <section class="legal-block" id="rechte">
+        <h2>8. Weitere Betroffenenrechte und Aufsichtsbehörde</h2>
+        <p>Sie haben gegenüber uns jederzeit folgende Rechte nach der DSGVO:</p>
+        <ul>
+          <li>Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)</li>
+          <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+          <li>Löschung Ihrer Daten (Art. 17 DSGVO)</li>
+          <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+          <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+          <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
+        </ul>
+        <p>
+          Zudem steht Ihnen gemäß Art. 77 DSGVO ein Beschwerderecht bei einer
+          Datenschutz-Aufsichtsbehörde zu. Zuständig in Nordrhein-Westfalen ist die
+          <strong>Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen (LDI NRW)</strong>,
+          Kavalleriestraße 2 bis 4, 40213 Düsseldorf.
+        </p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<!-- SYNC:FOOTER:START -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand-link" href="./index.html" aria-label="Akram Elgadra Tennisplatz Service, Startseite">
+        <img class="brand-logo brand-logo-light" src="./assets/images/original/logo-light-bg.jpg" alt="Akram Elgadra Tennisplatz Service" width="180" height="70">
+        <img class="brand-logo brand-logo-dark" src="./assets/images/original/logo-main.png" alt="Akram Elgadra Tennisplatz Service" width="210" height="70">
+      </a>
+      <p class="footer-note">Ziegelmehl Tennisplätze, Pflege und Gartenbau aus Bonn.</p>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Leistungen</h2>
+      <ul class="footer-list">
+        <li><a href="./neubau.html">Neubau aus Ziegelmehl</a></li>
+        <li><a href="./sanierung.html">Grundinstandsetzung</a></li>
+        <li><a href="./fruehjahrsueberholung.html">Frühjahrsüberholung</a></li>
+        <li><a href="./ausstattung.html">Ausstattung und Gartenbau</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Informationen</h2>
+      <ul class="footer-list">
+        <li><a href="./ueber-uns.html">Über uns</a></li>
+        <li><a href="./projekte.html">Unsere Arbeit</a></li>
+        <li><a href="./index.html#fragen">Häufige Fragen</a></li>
+        <li><a href="./impressum.html">Impressum</a></li>
+        <li><a href="./datenschutz.html">Datenschutzerklärung</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h2 class="footer-heading">Kontakt</h2>
+      <address class="footer-address">
+        <p>Röckumstraße 132, 53121 Bonn</p>
+        <p><a class="tabular" href="tel:+491775596650">+49 177 559 6650</a></p>
+        <p><a href="mailto:akram@elgadra-tennis.de">akram@elgadra-tennis.de</a></p>
+        <p><a href="https://wa.me/491775596650" target="_blank" rel="noopener noreferrer">WhatsApp</a></p>
+        <p class="footer-hours">Montag bis Freitag, 10:00 bis 18:00 Uhr</p>
+      </address>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© 2026 Akram Elgadra Tennisplatz Service</p>
+    <p>Inhaber: Akram Elgadra</p>
+  </div>
+</footer>
+<!-- SYNC:FOOTER:END -->
+</body>
+</html>
