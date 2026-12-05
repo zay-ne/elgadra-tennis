@@ -54,23 +54,70 @@ if (menuBtn && mobileDrawer) {
   });
 }
 
-/* 3. Subtle Intersection Reveal (skipped on reduced-motion) */
-const reveals = document.querySelectorAll('.reveal');
-if (reveals.length > 0 && !reducedMotion && 'IntersectionObserver' in window) {
-  const io = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
+/* 3. Smooth Staggered Scroll Reveals (skipped cleanly on reduced-motion) */
+const REVEAL_SELECTORS = [
+  '.reveal',
+  '.value-cell',
+  '.what-checklist li',
+  '.diagram-stage',
+  '.diagram-panel',
+  '.pillar-card',
+  '.faq-item',
+  '.channel-row',
+  '.contact-form',
+  '.spec-entry',
+  '.routing-card',
+  '.sheet-item',
+  '.field-card',
+  '.portrait-frame',
+  '.bio-content',
+  '.contact-strip',
+];
+
+const revealTargets = Array.from(
+  new Set(document.querySelectorAll(REVEAL_SELECTORS.join(',')))
+);
+
+if (revealTargets.length > 0) {
+  revealTargets.forEach((el) => el.setAttribute('data-reveal', ''));
+
+  if (!reducedMotion && 'IntersectionObserver' in window) {
+    const showElement = (el, delayMs) => {
+      el.style.setProperty('--reveal-delay', `${delayMs}ms`);
+      requestAnimationFrame(() => {
+        el.classList.add('is-visible');
+      });
+    };
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        let batchIndex = 0;
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const delay = Math.min(batchIndex * 75, 300);
+            showElement(entry.target, delay);
+            io.unobserve(entry.target);
+            batchIndex++;
+          }
         }
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -48px 0px' }
+    );
+
+    const vh = window.innerHeight || 800;
+    let initialIndex = 0;
+    for (const el of revealTargets) {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh * 0.94 && rect.bottom > 0) {
+        showElement(el, Math.min(initialIndex * 60, 240));
+        initialIndex++;
+      } else {
+        io.observe(el);
       }
-    },
-    { threshold: 0.1 }
-  );
-  reveals.forEach((el) => io.observe(el));
-} else {
-  reveals.forEach((el) => el.classList.add('is-visible'));
+    }
+  } else {
+    revealTargets.forEach((el) => el.classList.add('is-visible'));
+  }
 }
 
 /* 4. Interactive Clay Court Layers Cross-Section Diagram */
@@ -255,7 +302,10 @@ if (filterBtns.length > 0 && galleryItems.length > 0) {
     galleryItems.forEach((item) => {
       const match = cat === 'alle' || item.dataset.category === cat;
       item.hidden = !match;
-      if (match) visibleList.push(item);
+      if (match) {
+        visibleList.push(item);
+        item.classList.add('is-visible');
+      }
     });
   };
 

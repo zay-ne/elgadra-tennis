@@ -59,6 +59,7 @@
 
   /* Motion */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
   --dur: 220ms;
 
   /* Light Mode Palette (Measured WCAG AA/AAA) */
@@ -2100,23 +2101,42 @@ textarea {
 }
 
 /* ==========================================================================
-   Subtle Reveal & Reduced Motion Support
+   Smooth Staggered Scroll Reveals & Reduced Motion Support
    ========================================================================== */
-.reveal {
+.reveal,
+[data-reveal] {
   opacity: 1;
   transform: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .js-ready .reveal {
+  .js-ready .reveal,
+  .js-ready [data-reveal] {
     opacity: 0;
-    transform: translateY(10px);
-    transition: opacity 420ms var(--ease), transform 420ms var(--ease);
+    transform: translate3d(0, 22px, 0);
+    transition:
+      opacity 680ms var(--ease-reveal) var(--reveal-delay, 0ms),
+      transform 780ms var(--ease-reveal) var(--reveal-delay, 0ms);
   }
 
-  .js-ready .reveal.is-visible {
+  .js-ready .reveal.is-visible,
+  .js-ready [data-reveal].is-visible {
     opacity: 1;
-    transform: none;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* Gentle editorial photo settle on reveal */
+  .js-ready .what-media img,
+  .js-ready .field-card img,
+  .js-ready .portrait-frame img {
+    transform: scale(1.035);
+    transition: transform 960ms var(--ease-reveal) var(--reveal-delay, 0ms);
+  }
+
+  .js-ready .what-media.is-visible img,
+  .js-ready .field-card.is-visible img,
+  .js-ready .portrait-frame.is-visible img {
+    transform: scale(1);
   }
 }
 
@@ -2131,6 +2151,7 @@ textarea {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
   }
 
   .drain-stream {
