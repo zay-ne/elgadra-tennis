@@ -100,20 +100,9 @@
 <!-- SYNC:HEADER:END -->
 
 <main id="inhalt">
-  <!-- 1. Calm Editorial Hero (Mobile shows crisp clay court photo right at top) -->
-  <section class="hero-split">
-    <div class="hero-copy">
-      <h1 class="hero-title">Ziegelmehl Tennisplätze vom Fachbetrieb.</h1>
-      <p class="hero-lead">
-        Neubau, Sanierung, Frühjahrsüberholung und Pflege für Vereine, Schulen und Privatplätze
-        in Bonn.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="./kontakt.html">Anfrage senden</a>
-        <a class="btn btn-outline tabular" href="tel:+491775596650">+49 177 559 6650</a>
-      </div>
-    </div>
-    <div class="hero-media">
+  <!-- 1. Full-Bleed Panorama Hero with Overlapping Architectural Card -->
+  <section class="hero-panorama">
+    <div class="hero-panorama-media">
       <img
         src="./assets/images/generated/hero-clay-court.jpg"
         alt="Ziegelmehl Tennisplatz mit weißen Spielfeldlinien"
@@ -121,9 +110,22 @@
         height="768"
       >
     </div>
+    <div class="container hero-panorama-wrap">
+      <div class="hero-card">
+        <h1 class="hero-title">Ziegelmehl Tennisplätze vom Fachbetrieb.</h1>
+        <p class="hero-lead">
+          Neubau, Sanierung, Frühjahrsüberholung und Pflege für Vereinsplätze, Schulanlagen und
+          Privatplätze in Bonn.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./kontakt.html">Anfrage senden</a>
+          <a class="btn btn-outline tabular" href="tel:+491775596650">+49 177 559 6650</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- 2. Leistungen: 4 Clean Editorial Photo Cards -->
+  <!-- 2. Leistungen: Asymmetric 1+3 Editorial Showcase -->
   <section class="section">
     <div class="container">
       <div class="section-head section-head-row reveal">
@@ -134,24 +136,32 @@
         <a class="text-link" href="./leistungen.html">Alle Leistungen</a>
       </div>
 
-      <div class="photo-cards-grid">
-        <article class="photo-card reveal">
-          <a class="photo-card-media" href="./neubau.html" aria-label="Neubau aus Ziegelmehl ansehen">
-            <img
-              src="./assets/images/generated/service-neubau.jpg"
-              alt="Neu gebauter Ziegelmehl Tennisplatz mit weißen Linien"
-              width="1200"
-              height="900"
-              loading="lazy"
-            >
-          </a>
-          <div class="photo-card-body">
-            <h3><a href="./neubau.html">Neubau aus Ziegelmehl</a></h3>
-            <p>Tennisplätze aus Ziegelmehl, professionell geplant und umgesetzt.</p>
+      <!-- Featured Flagship Service (Full-Width 7/5 Split) -->
+      <article class="featured-service">
+        <a class="featured-service-media" href="./neubau.html" aria-label="Neubau aus Ziegelmehl ansehen">
+          <img
+            src="./assets/images/generated/service-neubau.jpg"
+            alt="Neu gebauter Ziegelmehl Tennisplatz mit weißen Linien"
+            width="1200"
+            height="900"
+            loading="lazy"
+          >
+        </a>
+        <div class="featured-service-body">
+          <h3><a href="./neubau.html">Neubau von Tennisplätzen aus Ziegelmehl</a></h3>
+          <p>
+            Professionell geplanter und umgesetzter Neubau nach bewährtem System für
+            Vereinsplätze, Schulanlagen und private Tennisplätze.
+          </p>
+          <div>
+            <a class="text-link" href="./neubau.html">Mehr zum Neubau</a>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="photo-card reveal">
+      <!-- Clean 3-Column Row Underneath -->
+      <div class="photo-cards-trio">
+        <article class="photo-card">
           <a class="photo-card-media" href="./sanierung.html" aria-label="Grundinstandsetzung und Teilreparaturen ansehen">
             <img
               src="./assets/images/generated/service-sanierung.jpg"
@@ -167,7 +177,7 @@
           </div>
         </article>
 
-        <article class="photo-card reveal">
+        <article class="photo-card">
           <a class="photo-card-media" href="./fruehjahrsueberholung.html" aria-label="Frühjahrsüberholungen ansehen">
             <img
               src="./assets/images/generated/service-fruehjahr.jpg"
@@ -183,7 +193,7 @@
           </div>
         </article>
 
-        <article class="photo-card reveal">
+        <article class="photo-card">
           <a class="photo-card-media" href="./ausstattung.html" aria-label="Ausstattung, Pflege und Gartenbau ansehen">
             <img
               src="./assets/images/generated/service-ausstattung.jpg"
@@ -202,7 +212,7 @@
     </div>
   </section>
 
-  <!-- 3. Interactive Clay Court Layers Blueprint (Compact Mobile Controls) -->
+  <!-- 3. Dark Technical Band: Interactive Clay Court Layers Blueprint -->
   <section class="diagram-section" id="schichtenaufbau">
     <div class="container">
       <div class="section-head section-head-row">
@@ -362,24 +372,28 @@
     </div>
   </section>
 
-  <!-- 4. Compact About & Craftsmanship Block (30+ Years + Authentic On-Site Photo) -->
+  <!-- 4. Asymmetric 4/8 Editorial About Spread (30+ Stat Anchor + Wide Authentic Photo) -->
   <section class="section section-surface">
-    <div class="container heritage-grid">
-      <div class="what-media reveal">
-        <img
-          src="./assets/images/original/work-leveling.jpg"
-          alt="Akram Elgadra prüft den Unterbau mit einem optischen Nivelliergerät"
-          width="1080"
-          height="1080"
-          loading="lazy"
-        >
+    <div class="container about-spread">
+      <div class="about-stat-col">
+        <span class="about-big-stat tabular">30+</span>
+        <h2>Jahre Erfahrung im Tennisplatzbau</h2>
+        <p>Gegründet in Bonn nach langjähriger Tätigkeit bei Dieckmann Tennisplatzbau.</p>
       </div>
-      <div class="reveal">
-        <h2 class="section-title">Über 30 Jahre Erfahrung im Tennisplatzbau</h2>
+
+      <div class="about-story-col">
+        <div class="about-wide-media">
+          <img
+            src="./assets/images/original/work-leveling.jpg"
+            alt="Akram Elgadra prüft den Unterbau mit einem optischen Nivelliergerät"
+            width="1080"
+            height="1080"
+            loading="lazy"
+          >
+        </div>
         <p class="section-sub">
-          Nach langjähriger Tätigkeit bei Dieckmann Tennisplatzbau führt Akram Elgadra die
-          bewährte Handwerksqualität mit seinem eigenen Betrieb in Bonn fort. Persönlich betreut
-          für Vereinsplätze, Schulanlagen, Privatplätze und Gartenprojekte.
+          Persönliche Betreuung und zuverlässige Ausführung für Vereinsplätze, Schulanlagen,
+          Privatplätze und Gartenprojekte.
         </p>
         <div class="hero-actions">
           <a class="btn btn-outline" href="./ueber-uns.html">Über uns</a>
@@ -389,17 +403,15 @@
     </div>
   </section>
 
-  <!-- 5. Clean Direct Contact Band (Mobile-Optimized Touch Buttons) -->
-  <section class="section section-alt">
-    <div class="container contact-cta-box reveal">
-      <div>
-        <h2 class="section-title">Direkter Kontakt in Bonn</h2>
-        <p class="section-sub">Montag bis Freitag, 10:00 bis 18:00 Uhr. Röckumstraße 132, 53121 Bonn.</p>
-      </div>
-      <div class="contact-cta-actions">
-        <a class="btn btn-primary" href="./kontakt.html">Anfrage senden</a>
-        <a class="btn btn-outline tabular" href="tel:+491775596650">+49 177 559 6650</a>
-        <a class="btn btn-subtle" href="https://wa.me/491775596650" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+  <!-- 5. Bold Deep Clay Contact Finale Band -->
+  <section class="contact-finale">
+    <div class="container contact-finale-inner">
+      <h2>Direkter Kontakt in Bonn</h2>
+      <p>Montag bis Freitag, 10:00 bis 18:00 Uhr. Röckumstraße 132, 53121 Bonn.</p>
+      <div class="finale-actions">
+        <a class="btn btn-finale-primary" href="./kontakt.html">Anfrage senden</a>
+        <a class="btn btn-finale-outline tabular" href="tel:+491775596650">+49 177 559 6650</a>
+        <a class="btn btn-finale-outline" href="https://wa.me/491775596650" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </div>
   </section>
