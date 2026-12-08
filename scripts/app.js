@@ -127,7 +127,7 @@ if (revealTargets.length > 0) {
   }
 }
 
-/* 4. Interactive Clay Court Layers Cross-Section Diagram */
+/* 4. Calm Interactive Clay Court Cross-Section Plate */
 const diagramRoot = document.getElementById('schichtenaufbau');
 if (diagramRoot) {
   const LAYERS = [
@@ -139,7 +139,7 @@ if (diagramRoot) {
       material: 'Feinkörniges Ziegelmehl',
       desc: 'Oberste Spielschicht für gleichmäßigen Ballabsprung und kontrolliertes Gleiten.',
       note: 'Wird im Rahmen der Frühjahrsüberholung abgetragen und frisch eingebaut.',
-      explodeY: -44,
+      baseY: -28,
     },
     {
       id: 'dynamisch',
@@ -149,7 +149,7 @@ if (diagramRoot) {
       material: 'Ziegelbrechsand',
       desc: 'Bindet Feuchtigkeit, sorgt für Trittfestigkeit und leitet Niederschlag nach unten ab.',
       note: 'Trägt maßgeblich zu einem ebenen und angenehmen Spielgefühl bei.',
-      explodeY: -22,
+      baseY: -14,
     },
     {
       id: 'tragschicht',
@@ -159,7 +159,7 @@ if (diagramRoot) {
       material: 'Gebrochenes Mineralgemisch',
       desc: 'Sichert dauerhafte Ebenheit und leitet Sickerwasser zuverlässig in den Unterbau.',
       note: 'Stabile Basis für den gesamten Platzaufbau.',
-      explodeY: 0,
+      baseY: 0,
     },
     {
       id: 'filterschicht',
@@ -169,7 +169,7 @@ if (diagramRoot) {
       material: 'Wasserdurchlässiger Kies',
       desc: 'Schützt vor Frosthebungen und verhindert das Aufsteigen feiner Bodenteilchen.',
       note: 'Erhält die Wasserdurchlässigkeit des Platzes langfristig.',
-      explodeY: 22,
+      baseY: 14,
     },
     {
       id: 'drainage',
@@ -179,19 +179,14 @@ if (diagramRoot) {
       material: 'Dränrohre im Untergrund',
       desc: 'Führt Sickerwasser gezielt ab, damit der Platz nach Regen rasch abtrocknet.',
       note: 'Grundlage für verlässliche Bespielbarkeit während der gesamten Saison.',
-      explodeY: 44,
+      baseY: 28,
     },
   ];
 
   let activeIdx = 0;
-  let exploded = true;
-  let drainageVisible = true;
 
   const svgGroups = diagramRoot.querySelectorAll('.layer-group');
   const tabs = diagramRoot.querySelectorAll('.layer-tab');
-  const explodeBtn = diagramRoot.querySelector('#toggle-explode');
-  const drainBtn = diagramRoot.querySelector('#toggle-drain');
-  const drainLines = diagramRoot.querySelector('#drain-overlay');
 
   const specDin = diagramRoot.querySelector('#spec-din');
   const specDepth = diagramRoot.querySelector('#spec-depth');
@@ -206,42 +201,15 @@ if (diagramRoot) {
     svgGroups.forEach((group) => {
       const idx = Number(group.getAttribute('data-layer-index'));
       const isCurrent = idx === activeIdx;
-      const offsetY = (exploded ? LAYERS[idx].explodeY : 0) + (isCurrent ? -4 : 0);
+      const offsetY = LAYERS[idx].baseY + (isCurrent ? -3 : 0);
       group.style.transform = `translateY(${offsetY}px)`;
-      group.style.opacity = isCurrent ? '1' : '0.88';
-
-      const polys = group.querySelectorAll('polygon[data-face]');
-      polys.forEach((p) => {
-        p.setAttribute('stroke', isCurrent ? '#C7E64D' : 'rgba(255,255,255,0.2)');
-        p.setAttribute('stroke-width', isCurrent ? '1.8' : '0.8');
-      });
-
-      const badge = group.querySelector('[data-badge]');
-      const badgeText = group.querySelector('text[data-badge-text]');
-      const leader = group.querySelector('line[data-leader]');
-      if (badge && badgeText && leader) {
-        badge.setAttribute('fill', isCurrent ? '#C7E64D' : '#262B33');
-        badge.setAttribute('stroke', isCurrent ? '#C7E64D' : 'rgba(255,255,255,0.28)');
-        badgeText.setAttribute('fill', isCurrent ? '#141517' : '#F2F0EB');
-        leader.setAttribute('stroke', isCurrent ? '#C7E64D' : 'rgba(255,255,255,0.35)');
-      }
+      group.classList.toggle('is-active', isCurrent);
     });
 
     tabs.forEach((tab) => {
       const idx = Number(tab.getAttribute('data-layer-index'));
       tab.setAttribute('aria-selected', String(idx === activeIdx));
     });
-
-    if (explodeBtn) {
-      explodeBtn.setAttribute('aria-pressed', String(exploded));
-      explodeBtn.textContent = exploded ? 'Kompaktansicht' : 'Explosionsansicht';
-    }
-
-    if (drainBtn && drainLines) {
-      drainBtn.setAttribute('aria-pressed', String(drainageVisible));
-      drainBtn.textContent = drainageVisible ? 'Entwässerung aus' : 'Entwässerung ein';
-      drainLines.style.display = drainageVisible ? '' : 'none';
-    }
 
     if (specDin) specDin.textContent = active.step;
     if (specDepth) specDepth.textContent = active.depth;
@@ -273,20 +241,6 @@ if (diagramRoot) {
       renderDiagram();
     });
   });
-
-  if (explodeBtn) {
-    explodeBtn.addEventListener('click', () => {
-      exploded = !exploded;
-      renderDiagram();
-    });
-  }
-
-  if (drainBtn) {
-    drainBtn.addEventListener('click', () => {
-      drainageVisible = !drainageVisible;
-      renderDiagram();
-    });
-  }
 
   renderDiagram();
 }

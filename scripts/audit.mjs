@@ -72,10 +72,10 @@ const CONTRAST_PAIRS = [
   ['Dark clay / surface', '#EE827D', '#1C1E21', 4.5],
   ['Dark clay / surface-alt', '#EE827D', '#23262A', 4.5],
   ['Dark notice ink / bg', '#F7E8C8', '#2B2415', 4.5],
-  ['Diagram ink / panel', '#F2F0EB', '#212429', 4.5],
-  ['Diagram muted / panel', '#B8BDC4', '#212429', 4.5],
-  ['Diagram accent / panel', '#C7E64D', '#212429', 4.5],
-  ['Diagram badge active text / fill', '#141517', '#C7E64D', 4.5],
+  ['Diagram active badge (Light)', '#FFFFFF', '#A52422', 4.5],
+  ['Diagram active badge (Dark)', '#FFFFFF', '#C42B28', 4.5],
+  ['Diagram inactive badge (Light)', '#191A1C', '#ECE8DF', 4.5],
+  ['Diagram inactive badge (Dark)', '#F2F0EB', '#23262A', 4.5],
 ];
 
 console.log('--- WCAG AA Contrast Measurements ---');
